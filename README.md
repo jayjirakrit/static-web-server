@@ -1,6 +1,7 @@
 # Static Web Server
 
 A multi-threaded static web server written in Python, designed to serve web applications efficiently.
+Hosting files with be located in www directory for web server to serve the the incoming request.
 
 ## Prerequisites
 
